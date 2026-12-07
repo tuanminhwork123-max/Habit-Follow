@@ -1,0 +1,19 @@
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Backups / exports
+habitflow-backup-*.json
+habitflow-timetable-*.ics
+
+# Installers / binaries
+*.exe
+*.zip
+*.7z
+*.lnk
