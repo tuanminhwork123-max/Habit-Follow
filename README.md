@@ -35,8 +35,8 @@ HabitFlow là ứng dụng web một trang (single-page app) viết bằng **HTM
 ## 🚀 Bắt đầu nhanh
 
 ```bash
-git clone https://github.com/tuanminhwork123-max/HabitFlow.git
-cd HabitFlow
+git clone https://github.com/tuanminhwork123-max/Habit-Follow.git
+cd Habit-Follow
 ```
 
 - **Windows:** nhấp đúp `HabitFlow.bat` → app mở trong cửa sổ riêng (Microsoft Edge, chế độ app).
