@@ -22,10 +22,20 @@ HabitFlow là ứng dụng web một trang (single-page app) viết bằng **HTM
 
 Ứng dụng kết hợp **theo dõi thói quen**, **thời khóa biểu kiểu Google Calendar**, **nhật ký**, **Pomodoro** và **gamification (XP, cấp độ, huy hiệu)** trong một giao diện gọn gàng, hỗ trợ sáng/tối và Tiếng Việt/English.
 
+## 🖼️ Giao diện
+
+| 🗓️ Thời khóa biểu (Tuần) | ☀️ Hôm nay |
+| :---: | :---: |
+| ![Thời khóa biểu](screenshots/timetable.png) | ![Hôm nay](screenshots/today.png) |
+
+| 📊 Thống kê & Bản đồ nhiệt | 🏆 Phần thưởng & Huy hiệu |
+| :---: | :---: |
+| ![Thống kê](screenshots/stats.png) | ![Phần thưởng](screenshots/rewards.png) |
+
 ## 🚀 Bắt đầu nhanh
 
 ```bash
-git clone https://github.com/<your-username>/HabitFlow.git
+git clone https://github.com/tuanminhwork123-max/HabitFlow.git
 cd HabitFlow
 ```
 
@@ -74,7 +84,8 @@ HabitFlow/
 ├── timetable.js     # mô-đun thời khóa biểu
 ├── habitflow.ico    # biểu tượng app
 ├── HabitFlow.bat    # mở app dạng cửa sổ riêng (Windows)
-└── TaoShortcut.ps1  # tạo shortcut ra Desktop (Windows)
+├── TaoShortcut.ps1  # tạo shortcut ra Desktop (Windows)
+└── screenshots/     # ảnh minh họa giao diện
 ```
 
 Mở thẳng một trang qua hash: `index.html#timetable`, `#stats`, `#focus`, `#rewards`…
